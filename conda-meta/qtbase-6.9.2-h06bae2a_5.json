@@ -1,0 +1,1556 @@
+{
+  "name": "qtbase",
+  "version": "6.9.2",
+  "build": "h06bae2a_5",
+  "build_number": 5,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "qtbase-6.9.2-h06bae2a_5.conda",
+  "md5": "e096aa0a8f9a382a5d54e4ab1156e3d1",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/qtbase-6.9.2-h06bae2a_5.conda",
+  "sha256": "6a85170d091f1af57764422e56a1e2dc0a619efcc3d33fded189309308e53cb2",
+  "depends": [
+    "__win >=10.0.17763",
+    "harfbuzz >=10.2.0,<11.0a0",
+    "icu >=73.1,<74.0a0",
+    "jpeg >=9e,<10a",
+    "libglib >=2.84.4,<3.0a0",
+    "libpng >=1.6.50,<1.7.0a0",
+    "libpq >=17.6,<18.0a0",
+    "mysql-libs >=9.3.0,<9.4.0a0",
+    "openssl >=3.0.18,<4.0a0",
+    "pcre2 >=10.46,<10.47.0a0",
+    "sqlite >=3.51.0,<4.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.42.34433",
+    "zlib >=1.2.13,<2.0a0",
+    "zstd >=1.5.6,<1.6.0a0"
+  ],
+  "constrains": [],
+  "license": "LGPL-3.0-only",
+  "timestamp": 1763043800000,
+  "size": 24602937,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\qtbase-6.9.2-h06bae2a_5.conda",
+  "extracted_package_dir": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\qtbase-6.9.2-h06bae2a_5",
+  "files": [
+    "Library/bin/Qt6Concurrent.dll",
+    "Library/bin/Qt6Core.dll",
+    "Library/bin/Qt6DBus.dll",
+    "Library/bin/Qt6Gui.dll",
+    "Library/bin/Qt6Network.dll",
+    "Library/bin/Qt6OpenGL.dll",
+    "Library/bin/Qt6OpenGLWidgets.dll",
+    "Library/bin/Qt6PrintSupport.dll",
+    "Library/bin/Qt6Sql.dll",
+    "Library/bin/Qt6Test.dll",
+    "Library/bin/Qt6Widgets.dll",
+    "Library/bin/Qt6Xml.dll",
+    "Library/bin/opengl32sw.dll",
+    "Library/bin/qt6.conf",
+    "Library/lib/qt6/bin/Qt6Concurrent.dll",
+    "Library/lib/qt6/bin/Qt6Core.dll",
+    "Library/lib/qt6/bin/Qt6DBus.dll",
+    "Library/lib/qt6/bin/Qt6Gui.dll",
+    "Library/lib/qt6/bin/Qt6Network.dll",
+    "Library/lib/qt6/bin/Qt6OpenGL.dll",
+    "Library/lib/qt6/bin/Qt6OpenGLWidgets.dll",
+    "Library/lib/qt6/bin/Qt6PrintSupport.dll",
+    "Library/lib/qt6/bin/Qt6Sql.dll",
+    "Library/lib/qt6/bin/Qt6Test.dll",
+    "Library/lib/qt6/bin/Qt6Widgets.dll",
+    "Library/lib/qt6/bin/Qt6Xml.dll",
+    "Library/lib/qt6/plugins/generic/qtuiotouchplugin.dll",
+    "Library/lib/qt6/plugins/imageformats/qgif.dll",
+    "Library/lib/qt6/plugins/imageformats/qico.dll",
+    "Library/lib/qt6/plugins/imageformats/qjpeg.dll",
+    "Library/lib/qt6/plugins/networkinformation/qglib.dll",
+    "Library/lib/qt6/plugins/networkinformation/qnetworklistmanager.dll",
+    "Library/lib/qt6/plugins/platforms/qdirect2d.dll",
+    "Library/lib/qt6/plugins/platforms/qminimal.dll",
+    "Library/lib/qt6/plugins/platforms/qoffscreen.dll",
+    "Library/lib/qt6/plugins/platforms/qwindows.dll",
+    "Library/lib/qt6/plugins/sqldrivers/qsqlite.dll",
+    "Library/lib/qt6/plugins/sqldrivers/qsqlodbc.dll",
+    "Library/lib/qt6/plugins/sqldrivers/qsqlpsql.dll",
+    "Library/lib/qt6/plugins/styles/qmodernwindowsstyle.dll",
+    "Library/lib/qt6/plugins/tls/qcertonlybackend.dll",
+    "Library/lib/qt6/plugins/tls/qopensslbackend.dll",
+    "Library/lib/qt6/plugins/tls/qschannelbackend.dll",
+    "Library/share/doc/qt6/config/exampleurl-qt3d.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtactiveqt.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtandroidextras.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtbase.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtcharts.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtconnectivity.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtdatavis3d.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtdeclarative.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtdoc.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtgamepad.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtgraphicaleffects.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtimageformats.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtlocation.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtlottie.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtmacextras.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtmultimedia.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtnetworkauth.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtpositioning.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtpurchasing.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtquickcontrols.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtquickcontrols2.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtremoteobjects.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtscript.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtscxml.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtsensors.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtserialbus.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtserialport.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtspeech.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtsvg.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qttools.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtvirtualkeyboard.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwayland.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwebchannel.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwebengine.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwebsockets.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwebview.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtwinextras.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtx11extras.qdocconf",
+    "Library/share/doc/qt6/config/exampleurl-qtxmlpatterns.qdocconf",
+    "Library/share/doc/qt6/global/compat.qdocconf",
+    "Library/share/doc/qt6/global/config.qdocconf",
+    "Library/share/doc/qt6/global/cpp-doc-macros.qdocconf",
+    "Library/share/doc/qt6/global/externalsites.qdocconf",
+    "Library/share/doc/qt6/global/externalsites/external-resources.qdoc",
+    "Library/share/doc/qt6/global/externalsites/qt-webpages.qdoc",
+    "Library/share/doc/qt6/global/externalsites/qtcreator.qdoc",
+    "Library/share/doc/qt6/global/externalsites/qtdesignstudio.qdoc",
+    "Library/share/doc/qt6/global/externalsites/rfc.qdoc",
+    "Library/share/doc/qt6/global/fileextensions.qdocconf",
+    "Library/share/doc/qt6/global/grid.qdocconf",
+    "Library/share/doc/qt6/global/html-config.qdocconf",
+    "Library/share/doc/qt6/global/html-footer-online.qdocconf",
+    "Library/share/doc/qt6/global/html-footer.qdocconf",
+    "Library/share/doc/qt6/global/html-header-offline.qdocconf",
+    "Library/share/doc/qt6/global/html-header-online.qdocconf",
+    "Library/share/doc/qt6/global/htmltabs.qdocconf",
+    "Library/share/doc/qt6/global/includes-online/search.qdoc",
+    "Library/share/doc/qt6/global/includes/cli-build-cmake.qdocinc",
+    "Library/share/doc/qt6/global/includes/corelib/port-from-qregexp.qdocinc",
+    "Library/share/doc/qt6/global/includes/examples-run.qdocinc",
+    "Library/share/doc/qt6/global/includes/module-use.qdocinc",
+    "Library/share/doc/qt6/global/includes/standardpath/functiondocs.qdocinc",
+    "Library/share/doc/qt6/global/macros-online.qdocconf",
+    "Library/share/doc/qt6/global/macros.qdocconf",
+    "Library/share/doc/qt6/global/manifest-meta.qdocconf",
+    "Library/share/doc/qt6/global/qt-cpp-defines.qdocconf",
+    "Library/share/doc/qt6/global/qt-html-templates-offline-simple.qdocconf",
+    "Library/share/doc/qt6/global/qt-html-templates-offline.qdocconf",
+    "Library/share/doc/qt6/global/qt-html-templates-online.qdocconf",
+    "Library/share/doc/qt6/global/qt-module-defaults-offline.qdocconf",
+    "Library/share/doc/qt6/global/qt-module-defaults-online-commercial.qdocconf",
+    "Library/share/doc/qt6/global/qt-module-defaults-online.qdocconf",
+    "Library/share/doc/qt6/global/qt-module-defaults.qdocconf",
+    "Library/share/doc/qt6/global/snippets/code/doc_src_port_from_qregexp.cpp",
+    "Library/share/doc/qt6/global/template/images/Qt-dark_gradient.png",
+    "Library/share/doc/qt6/global/template/images/Qt-footer-bg.jpg",
+    "Library/share/doc/qt6/global/template/images/Qt-footer_shadow.png",
+    "Library/share/doc/qt6/global/template/images/Qt-gradient.png",
+    "Library/share/doc/qt6/global/template/images/Qt-header-bg.jpg",
+    "Library/share/doc/qt6/global/template/images/Qt-logo.png",
+    "Library/share/doc/qt6/global/template/images/arrow.png",
+    "Library/share/doc/qt6/global/template/images/arrow_bc.png",
+    "Library/share/doc/qt6/global/template/images/arrow_down.png",
+    "Library/share/doc/qt6/global/template/images/bg_l.png",
+    "Library/share/doc/qt6/global/template/images/bg_l_blank.png",
+    "Library/share/doc/qt6/global/template/images/bg_ll_blank.png",
+    "Library/share/doc/qt6/global/template/images/bg_r.png",
+    "Library/share/doc/qt6/global/template/images/bg_ul_blank.png",
+    "Library/share/doc/qt6/global/template/images/bgrContent.png",
+    "Library/share/doc/qt6/global/template/images/blu_dot.png",
+    "Library/share/doc/qt6/global/template/images/box_bg.png",
+    "Library/share/doc/qt6/global/template/images/breadcrumb.png",
+    "Library/share/doc/qt6/global/template/images/btn_next.png",
+    "Library/share/doc/qt6/global/template/images/btn_prev.png",
+    "Library/share/doc/qt6/global/template/images/bullet_dn.png",
+    "Library/share/doc/qt6/global/template/images/bullet_gt.png",
+    "Library/share/doc/qt6/global/template/images/bullet_sq.png",
+    "Library/share/doc/qt6/global/template/images/bullet_up.png",
+    "Library/share/doc/qt6/global/template/images/feedbackground.png",
+    "Library/share/doc/qt6/global/template/images/header_bg.png",
+    "Library/share/doc/qt6/global/template/images/home.png",
+    "Library/share/doc/qt6/global/template/images/horBar.png",
+    "Library/share/doc/qt6/global/template/images/ico_out.png",
+    "Library/share/doc/qt6/global/template/images/logo.png",
+    "Library/share/doc/qt6/global/template/images/page.png",
+    "Library/share/doc/qt6/global/template/images/page_bg.png",
+    "Library/share/doc/qt6/global/template/images/spinner.gif",
+    "Library/share/doc/qt6/global/template/images/sprites-combined.png",
+    "Library/share/doc/qt6/global/template/scripts/extras.js",
+    "Library/share/doc/qt6/global/template/scripts/main.js",
+    "Library/share/doc/qt6/global/template/style/cookie-confirm.css",
+    "Library/share/doc/qt6/global/template/style/cookiebar-x.png",
+    "Library/share/doc/qt6/global/template/style/doc_search.png",
+    "Library/share/doc/qt6/global/template/style/gsc.css",
+    "Library/share/doc/qt6/global/template/style/htmltabs.css",
+    "Library/share/doc/qt6/global/template/style/icomoon.eot",
+    "Library/share/doc/qt6/global/template/style/icomoon.svg",
+    "Library/share/doc/qt6/global/template/style/icomoon.ttf",
+    "Library/share/doc/qt6/global/template/style/icomoon.woff",
+    "Library/share/doc/qt6/global/template/style/list_arrow.png",
+    "Library/share/doc/qt6/global/template/style/list_expand.png",
+    "Library/share/doc/qt6/global/template/style/offline-dark.css",
+    "Library/share/doc/qt6/global/template/style/offline-simple.css",
+    "Library/share/doc/qt6/global/template/style/offline.css",
+    "Library/share/doc/qt6/global/template/style/online.css",
+    "Library/share/doc/qt6/global/template/style/tech_preview.svg",
+    "Library/share/doc/qt6/global/template/style/theqtcompany.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/README.md",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/api-reference.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/app-development.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/build-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/demo-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/folder-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/getting-started.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/ide.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/installation.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/paste_general-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/platform-and-toolchain.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/settings-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/tutorials.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/images/web-32x32.png",
+    "Library/share/doc/qt6/global/tools-doc-front-page/tool-name.qdoc",
+    "Library/share/doc/qt6/global/warninglimit.qdocconf",
+    "Library/share/qt6/config.summary",
+    "qt6.conf"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/bin/Qt6Concurrent.dll",
+        "path_type": "hardlink",
+        "sha256": "b1606f4a0beb7c48e8fafe0bcfa3aa1c191887f607e9498ecda9c0b217106039",
+        "size_in_bytes": 35656,
+        "sha256_in_prefix": "b1606f4a0beb7c48e8fafe0bcfa3aa1c191887f607e9498ecda9c0b217106039"
+      },
+      {
+        "_path": "Library/bin/Qt6Core.dll",
+        "path_type": "hardlink",
+        "sha256": "7f27958ab971f58c4ca2a1a878cc09a0479bf648fae8d868f8bdb1a4ef3bb3a4",
+        "size_in_bytes": 5790024,
+        "sha256_in_prefix": "7f27958ab971f58c4ca2a1a878cc09a0479bf648fae8d868f8bdb1a4ef3bb3a4"
+      },
+      {
+        "_path": "Library/bin/Qt6DBus.dll",
+        "path_type": "hardlink",
+        "sha256": "2de17f83f1d006fe6863c93d20597abf05e346c013ac9e71faabd7a63f60f6a5",
+        "size_in_bytes": 758600,
+        "sha256_in_prefix": "2de17f83f1d006fe6863c93d20597abf05e346c013ac9e71faabd7a63f60f6a5"
+      },
+      {
+        "_path": "Library/bin/Qt6Gui.dll",
+        "path_type": "hardlink",
+        "sha256": "78b15fc7670a92a5c3f2d1149f3ab43f039514a0993ea12d8766f310dcf277e0",
+        "size_in_bytes": 8526152,
+        "sha256_in_prefix": "78b15fc7670a92a5c3f2d1149f3ab43f039514a0993ea12d8766f310dcf277e0"
+      },
+      {
+        "_path": "Library/bin/Qt6Network.dll",
+        "path_type": "hardlink",
+        "sha256": "322a849d22f4cf06c41b4f8584643d42e80f0d57e41378a9b40de207cec1f0b8",
+        "size_in_bytes": 1777992,
+        "sha256_in_prefix": "322a849d22f4cf06c41b4f8584643d42e80f0d57e41378a9b40de207cec1f0b8"
+      },
+      {
+        "_path": "Library/bin/Qt6OpenGL.dll",
+        "path_type": "hardlink",
+        "sha256": "56878114ae5bec6bfeac649c0f2910e4cceaf345024920962f613796a659b652",
+        "size_in_bytes": 1986888,
+        "sha256_in_prefix": "56878114ae5bec6bfeac649c0f2910e4cceaf345024920962f613796a659b652"
+      },
+      {
+        "_path": "Library/bin/Qt6OpenGLWidgets.dll",
+        "path_type": "hardlink",
+        "sha256": "b469e5669adf5ceb74724a5c852021cc19c005d1f90254e1fd09560e3b107fc6",
+        "size_in_bytes": 64328,
+        "sha256_in_prefix": "b469e5669adf5ceb74724a5c852021cc19c005d1f90254e1fd09560e3b107fc6"
+      },
+      {
+        "_path": "Library/bin/Qt6PrintSupport.dll",
+        "path_type": "hardlink",
+        "sha256": "40ec5efdbee8086df333b4cae153ea20e4df140c0ba547e6c30ff53cee5eb8f9",
+        "size_in_bytes": 403784,
+        "sha256_in_prefix": "40ec5efdbee8086df333b4cae153ea20e4df140c0ba547e6c30ff53cee5eb8f9"
+      },
+      {
+        "_path": "Library/bin/Qt6Sql.dll",
+        "path_type": "hardlink",
+        "sha256": "d4923753a3b74767566ebdf0c29e2bd3a25761f59189317e96f37c6e30101444",
+        "size_in_bytes": 330056,
+        "sha256_in_prefix": "d4923753a3b74767566ebdf0c29e2bd3a25761f59189317e96f37c6e30101444"
+      },
+      {
+        "_path": "Library/bin/Qt6Test.dll",
+        "path_type": "hardlink",
+        "sha256": "67c84d8ea3be3e4305c7da663f736da02e4ebfc6f4f73a3097fd7cfc1616dee9",
+        "size_in_bytes": 399176,
+        "sha256_in_prefix": "67c84d8ea3be3e4305c7da663f736da02e4ebfc6f4f73a3097fd7cfc1616dee9"
+      },
+      {
+        "_path": "Library/bin/Qt6Widgets.dll",
+        "path_type": "hardlink",
+        "sha256": "a98583024112ad971fa41385310ed8cd423891db377fce84b5b7822e83205a4b",
+        "size_in_bytes": 6571336,
+        "sha256_in_prefix": "a98583024112ad971fa41385310ed8cd423891db377fce84b5b7822e83205a4b"
+      },
+      {
+        "_path": "Library/bin/Qt6Xml.dll",
+        "path_type": "hardlink",
+        "sha256": "c922867853638d8b662856f9107ebc8a180ca795cc02c41b467cc806306fdbdd",
+        "size_in_bytes": 158024,
+        "sha256_in_prefix": "c922867853638d8b662856f9107ebc8a180ca795cc02c41b467cc806306fdbdd"
+      },
+      {
+        "_path": "Library/bin/opengl32sw.dll",
+        "path_type": "hardlink",
+        "sha256": "963641a718f9cae2705d5299eae9b7444e84e72ab3bef96a691510dd05fa1da4",
+        "size_in_bytes": 20923392,
+        "sha256_in_prefix": "963641a718f9cae2705d5299eae9b7444e84e72ab3bef96a691510dd05fa1da4"
+      },
+      {
+        "_path": "Library/bin/qt6.conf",
+        "prefix_placeholder": "C:/miniconda3/conda-bld/qtbase_1763043044741/_h_env",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e0a6354234de75b1ed01c317b7998c4fc9bf590fe34615244c6c6d60d0aad760",
+        "size_in_bytes": 1836,
+        "sha256_in_prefix": "b216abc9961058866121a06b81f558fa0a27e86f40f4415ae07d4bf9eace4ee5"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Concurrent.dll",
+        "path_type": "hardlink",
+        "sha256": "6c24ce55fa95bff5bcbcac0d67242855e1420784a0cb246fcf38da9019b49d9e",
+        "size_in_bytes": 35656,
+        "sha256_in_prefix": "6c24ce55fa95bff5bcbcac0d67242855e1420784a0cb246fcf38da9019b49d9e"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Core.dll",
+        "path_type": "hardlink",
+        "sha256": "cc2e305d9199a220d0de97cc91f43f20239854677de634f4175393dc1b6d7f92",
+        "size_in_bytes": 5790024,
+        "sha256_in_prefix": "cc2e305d9199a220d0de97cc91f43f20239854677de634f4175393dc1b6d7f92"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6DBus.dll",
+        "path_type": "hardlink",
+        "sha256": "0162f63526b20d5daab9da307cd59fbd1d5b9c8e410b95f8eb5d2b32158070df",
+        "size_in_bytes": 758600,
+        "sha256_in_prefix": "0162f63526b20d5daab9da307cd59fbd1d5b9c8e410b95f8eb5d2b32158070df"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Gui.dll",
+        "path_type": "hardlink",
+        "sha256": "bc6e6ba1a8154483a1aec9e687aee5ab12c68e0b40dc21a253220813b03df824",
+        "size_in_bytes": 8526152,
+        "sha256_in_prefix": "bc6e6ba1a8154483a1aec9e687aee5ab12c68e0b40dc21a253220813b03df824"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Network.dll",
+        "path_type": "hardlink",
+        "sha256": "dd63d76ccda6226010ec11bea2f832f9e96f8bf6eb2cb35d844ddebd89d60832",
+        "size_in_bytes": 1777992,
+        "sha256_in_prefix": "dd63d76ccda6226010ec11bea2f832f9e96f8bf6eb2cb35d844ddebd89d60832"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6OpenGL.dll",
+        "path_type": "hardlink",
+        "sha256": "43752a876dc3c52eeadce1a02f33b3e56dbe75ed4c70c688e203dc35e837d558",
+        "size_in_bytes": 1986888,
+        "sha256_in_prefix": "43752a876dc3c52eeadce1a02f33b3e56dbe75ed4c70c688e203dc35e837d558"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6OpenGLWidgets.dll",
+        "path_type": "hardlink",
+        "sha256": "db59c78345d198934cb55c63f5715b681e6a5fef013e3d9ad3f91a3bc4dcd17b",
+        "size_in_bytes": 64328,
+        "sha256_in_prefix": "db59c78345d198934cb55c63f5715b681e6a5fef013e3d9ad3f91a3bc4dcd17b"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6PrintSupport.dll",
+        "path_type": "hardlink",
+        "sha256": "19123e16afea536790be5826d19ce95c38e4b7102df964d59a48a4ff6b26a9c0",
+        "size_in_bytes": 403784,
+        "sha256_in_prefix": "19123e16afea536790be5826d19ce95c38e4b7102df964d59a48a4ff6b26a9c0"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Sql.dll",
+        "path_type": "hardlink",
+        "sha256": "12dc64dbc0a10fed0d4e69c029a303e184b62934f0b3b25a1dc533f4a5d20cb0",
+        "size_in_bytes": 330056,
+        "sha256_in_prefix": "12dc64dbc0a10fed0d4e69c029a303e184b62934f0b3b25a1dc533f4a5d20cb0"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Test.dll",
+        "path_type": "hardlink",
+        "sha256": "48a302060a855ab140a8aa0c15be45d4deed950c3552b7709fe3aa221585c86f",
+        "size_in_bytes": 399176,
+        "sha256_in_prefix": "48a302060a855ab140a8aa0c15be45d4deed950c3552b7709fe3aa221585c86f"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Widgets.dll",
+        "path_type": "hardlink",
+        "sha256": "389068e4f403b4dbe1c65648b7ff94681c428e7ae0fe61559be26261ca80f434",
+        "size_in_bytes": 6571336,
+        "sha256_in_prefix": "389068e4f403b4dbe1c65648b7ff94681c428e7ae0fe61559be26261ca80f434"
+      },
+      {
+        "_path": "Library/lib/qt6/bin/Qt6Xml.dll",
+        "path_type": "hardlink",
+        "sha256": "c40266b69dda359fa5465310db282c570f0410ac2645103bb7c517b63c295fd0",
+        "size_in_bytes": 158024,
+        "sha256_in_prefix": "c40266b69dda359fa5465310db282c570f0410ac2645103bb7c517b63c295fd0"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/generic/qtuiotouchplugin.dll",
+        "path_type": "hardlink",
+        "sha256": "341c4f191387927970e505ce5303a647841d73209edf724c24515e68451a620e",
+        "size_in_bytes": 101704,
+        "sha256_in_prefix": "341c4f191387927970e505ce5303a647841d73209edf724c24515e68451a620e"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/imageformats/qgif.dll",
+        "path_type": "hardlink",
+        "sha256": "fef71b0904cc01ecc16a538f38cb2f592114bdfcd8533765e0d43963e4fd0efc",
+        "size_in_bytes": 47432,
+        "sha256_in_prefix": "fef71b0904cc01ecc16a538f38cb2f592114bdfcd8533765e0d43963e4fd0efc"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/imageformats/qico.dll",
+        "path_type": "hardlink",
+        "sha256": "e5cb69c8dd9b7705b45a40434564731315dd3ccf434ac912d7682481aa14fac1",
+        "size_in_bytes": 45896,
+        "sha256_in_prefix": "e5cb69c8dd9b7705b45a40434564731315dd3ccf434ac912d7682481aa14fac1"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/imageformats/qjpeg.dll",
+        "path_type": "hardlink",
+        "sha256": "fbff49fb66db2e85f6785db61a397953564cc9e2a85a6e917afd97bcb68882fb",
+        "size_in_bytes": 64328,
+        "sha256_in_prefix": "fbff49fb66db2e85f6785db61a397953564cc9e2a85a6e917afd97bcb68882fb"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/networkinformation/qglib.dll",
+        "path_type": "hardlink",
+        "sha256": "f32ffb35de8558b2931460450c406de1647500477139445d027b7203d819de41",
+        "size_in_bytes": 33608,
+        "sha256_in_prefix": "f32ffb35de8558b2931460450c406de1647500477139445d027b7203d819de41"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/networkinformation/qnetworklistmanager.dll",
+        "path_type": "hardlink",
+        "sha256": "6abc55758fdac04487fbce0c95a90b4fa883d88e789a9d625809eddcc64a3510",
+        "size_in_bytes": 69448,
+        "sha256_in_prefix": "6abc55758fdac04487fbce0c95a90b4fa883d88e789a9d625809eddcc64a3510"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/platforms/qdirect2d.dll",
+        "path_type": "hardlink",
+        "sha256": "2a817b990485b91909deca6bc42581b6efd87e3572bf04a4281536102ef39c3a",
+        "size_in_bytes": 1013576,
+        "sha256_in_prefix": "2a817b990485b91909deca6bc42581b6efd87e3572bf04a4281536102ef39c3a"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/platforms/qminimal.dll",
+        "path_type": "hardlink",
+        "sha256": "d743874fba98f92aaee959dcf049693d18d9efa9883fa716be57699f4acecfe2",
+        "size_in_bytes": 60744,
+        "sha256_in_prefix": "d743874fba98f92aaee959dcf049693d18d9efa9883fa716be57699f4acecfe2"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/platforms/qoffscreen.dll",
+        "path_type": "hardlink",
+        "sha256": "7c0f56655e0933679e5435e8a75b4d5c52f77cb139ae4b4cd8c43092f1b21b7e",
+        "size_in_bytes": 109384,
+        "sha256_in_prefix": "7c0f56655e0933679e5435e8a75b4d5c52f77cb139ae4b4cd8c43092f1b21b7e"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/platforms/qwindows.dll",
+        "path_type": "hardlink",
+        "sha256": "411bb146b8248e76a375b7363fb3032eacb5235d9d6ec8f790ad15b8a8a0bce7",
+        "size_in_bytes": 941896,
+        "sha256_in_prefix": "411bb146b8248e76a375b7363fb3032eacb5235d9d6ec8f790ad15b8a8a0bce7"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/sqldrivers/qsqlite.dll",
+        "path_type": "hardlink",
+        "sha256": "cd8639217650099700b2dd8b561c063ea82fc5c54645ef8d823e1240a9681045",
+        "size_in_bytes": 100168,
+        "sha256_in_prefix": "cd8639217650099700b2dd8b561c063ea82fc5c54645ef8d823e1240a9681045"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/sqldrivers/qsqlodbc.dll",
+        "path_type": "hardlink",
+        "sha256": "ce49a28b459039f5a26a1722ecea1932626c258b7868036a48e50d56f164fbd1",
+        "size_in_bytes": 124232,
+        "sha256_in_prefix": "ce49a28b459039f5a26a1722ecea1932626c258b7868036a48e50d56f164fbd1"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/sqldrivers/qsqlpsql.dll",
+        "path_type": "hardlink",
+        "sha256": "ebb222bb806c0135e1b69054a7f0c79e2abea86e58ba843b696b06189f2b457d",
+        "size_in_bytes": 105800,
+        "sha256_in_prefix": "ebb222bb806c0135e1b69054a7f0c79e2abea86e58ba843b696b06189f2b457d"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/styles/qmodernwindowsstyle.dll",
+        "path_type": "hardlink",
+        "sha256": "687fc0ccced276d4d60014794dccd9f73069e768c56a9590221a400ec0d86ef0",
+        "size_in_bytes": 211272,
+        "sha256_in_prefix": "687fc0ccced276d4d60014794dccd9f73069e768c56a9590221a400ec0d86ef0"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/tls/qcertonlybackend.dll",
+        "path_type": "hardlink",
+        "sha256": "d4dc36d789ca2667ae17df49643d2fba936e3560dc4fd6e1c968049f3fee7056",
+        "size_in_bytes": 103240,
+        "sha256_in_prefix": "d4dc36d789ca2667ae17df49643d2fba936e3560dc4fd6e1c968049f3fee7056"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/tls/qopensslbackend.dll",
+        "path_type": "hardlink",
+        "sha256": "46120863afbe4ffa541fcb670283dbc19b45b814131c37a81ff0c8f3f439d851",
+        "size_in_bytes": 240456,
+        "sha256_in_prefix": "46120863afbe4ffa541fcb670283dbc19b45b814131c37a81ff0c8f3f439d851"
+      },
+      {
+        "_path": "Library/lib/qt6/plugins/tls/qschannelbackend.dll",
+        "path_type": "hardlink",
+        "sha256": "87deac3d636d761b9bbd58eb9d413363b8934e0c0078e0df7500261856339528",
+        "size_in_bytes": 260936,
+        "sha256_in_prefix": "87deac3d636d761b9bbd58eb9d413363b8934e0c0078e0df7500261856339528"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qt3d.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "ff746e9b9db71b1fa9ccd40fb23092a5571f2883288fbbd5fec94fa0b8664b13",
+        "size_in_bytes": 80,
+        "sha256_in_prefix": "ff746e9b9db71b1fa9ccd40fb23092a5571f2883288fbbd5fec94fa0b8664b13"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtactiveqt.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "be4c6324b01ce373dc2d019bb1dedf45b99bd182bc70bb7e60eb8c32ab795030",
+        "size_in_bytes": 86,
+        "sha256_in_prefix": "be4c6324b01ce373dc2d019bb1dedf45b99bd182bc70bb7e60eb8c32ab795030"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtandroidextras.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "6c34ce29c648ddce0d3a6da2c5d7bc1e8390d79ad56e40a128019738d6e01c92",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "6c34ce29c648ddce0d3a6da2c5d7bc1e8390d79ad56e40a128019738d6e01c92"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtbase.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "7171f65e3c6b56de54696037ab21908d92b28139d130e306e2d0da4572167dc4",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "7171f65e3c6b56de54696037ab21908d92b28139d130e306e2d0da4572167dc4"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtcharts.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "2af4eb85eea30a7124240d4594cdb0e7097b0cc5d12bd83cdc0458d1371085c2",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "2af4eb85eea30a7124240d4594cdb0e7097b0cc5d12bd83cdc0458d1371085c2"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtconnectivity.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "a4597800b8ed5cfc063b454a517a530c13870a4a3ef5abe965c476a91ffdc578",
+        "size_in_bytes": 90,
+        "sha256_in_prefix": "a4597800b8ed5cfc063b454a517a530c13870a4a3ef5abe965c476a91ffdc578"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtdatavis3d.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "5d3da70c64fc72a3963c90ec94065e03d9fdf686b301db01f64a400473fd11df",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "5d3da70c64fc72a3963c90ec94065e03d9fdf686b301db01f64a400473fd11df"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtdeclarative.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "cee6407e30497afa28bb9772f6df58f1001271dd10ce85b104edf4eeb96faf93",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "cee6407e30497afa28bb9772f6df58f1001271dd10ce85b104edf4eeb96faf93"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtdoc.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "35a39c1f25ddd4581feb8a2945065ce719fad978b948b5cd8e1d73d4584b531e",
+        "size_in_bytes": 81,
+        "sha256_in_prefix": "35a39c1f25ddd4581feb8a2945065ce719fad978b948b5cd8e1d73d4584b531e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtgamepad.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "e3aa9aebe78259999ece49b61264b78f2110b08c21281e02312c9d67569612e7",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "e3aa9aebe78259999ece49b61264b78f2110b08c21281e02312c9d67569612e7"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtgraphicaleffects.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "7ed0c2b0c67307bdefe11bd859e323c03677bc052f480b25fc6942bfc397439f",
+        "size_in_bytes": 94,
+        "sha256_in_prefix": "7ed0c2b0c67307bdefe11bd859e323c03677bc052f480b25fc6942bfc397439f"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtimageformats.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "4062ce49fbd41bfc5207c740bf677753e1ee09576f4cb5e26428155eca58ba01",
+        "size_in_bytes": 90,
+        "sha256_in_prefix": "4062ce49fbd41bfc5207c740bf677753e1ee09576f4cb5e26428155eca58ba01"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtlocation.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "a08b1ce61d376c23a9c97c477e6775465d6e37aa10e7cca15bad543c95c1923b",
+        "size_in_bytes": 86,
+        "sha256_in_prefix": "a08b1ce61d376c23a9c97c477e6775465d6e37aa10e7cca15bad543c95c1923b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtlottie.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "d540ff1e4f61cf9231dcb868cd1337009a986569120673a9e438647743041924",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "d540ff1e4f61cf9231dcb868cd1337009a986569120673a9e438647743041924"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtmacextras.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "2930d3968b272ab1510751c74e977dc2df5b8ed1be200156985a56a4b76e768e",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "2930d3968b272ab1510751c74e977dc2df5b8ed1be200156985a56a4b76e768e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtmultimedia.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "4440ee8e9579a1bc076bfcee443bf3f230d598be595c7244e9e657cc1d850709",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "4440ee8e9579a1bc076bfcee443bf3f230d598be595c7244e9e657cc1d850709"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtnetworkauth.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "cdc8fabb801a4d3ec06459e9f3163175e169da44a7d474ec992bd2de30d3a352",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "cdc8fabb801a4d3ec06459e9f3163175e169da44a7d474ec992bd2de30d3a352"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtpositioning.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "c5f0cdc9bfd7a6389aee056fa2c887946a59265278f6b54567475e020a502bcf",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "c5f0cdc9bfd7a6389aee056fa2c887946a59265278f6b54567475e020a502bcf"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtpurchasing.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "65dd111f00f1aa35fd081d847665b3fd8fb51464518ca199da0f59438571ed6b",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "65dd111f00f1aa35fd081d847665b3fd8fb51464518ca199da0f59438571ed6b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtquickcontrols.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "31a1f7985ff90835565184636b394165dd66fcbc047f0929e90530414662dbd0",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "31a1f7985ff90835565184636b394165dd66fcbc047f0929e90530414662dbd0"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtquickcontrols2.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "cee6407e30497afa28bb9772f6df58f1001271dd10ce85b104edf4eeb96faf93",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "cee6407e30497afa28bb9772f6df58f1001271dd10ce85b104edf4eeb96faf93"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtremoteobjects.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "8a56b6ab05cbc513b9021f12e21944c7c11b7e3c7930467754ce8bb545b596aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "8a56b6ab05cbc513b9021f12e21944c7c11b7e3c7930467754ce8bb545b596aa"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtscript.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "c6e6bb5f2ad3d3e7e5e5ce2455f1efe9935f3de0efd42669863b7d706a940b36",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "c6e6bb5f2ad3d3e7e5e5ce2455f1efe9935f3de0efd42669863b7d706a940b36"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtscxml.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "5c5912f27f721196ba7b5bde0f5ac646ea2b041bb5828c4f52a6c8de8e095b2f",
+        "size_in_bytes": 83,
+        "sha256_in_prefix": "5c5912f27f721196ba7b5bde0f5ac646ea2b041bb5828c4f52a6c8de8e095b2f"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtsensors.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "75845c4b437c154f9ff5820a37ff4b3098c07d7a16b63d1d7ff663dad5113452",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "75845c4b437c154f9ff5820a37ff4b3098c07d7a16b63d1d7ff663dad5113452"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtserialbus.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "ec88d021b7cc70b6d64757d77a7cd84371d1fd0adf1ef0ab8300261a38142c61",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "ec88d021b7cc70b6d64757d77a7cd84371d1fd0adf1ef0ab8300261a38142c61"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtserialport.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "6fd2ca3f3f25bb78c031cdcc71df3af94a98e329ad90fb68213a98a8e9ae61d9",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "6fd2ca3f3f25bb78c031cdcc71df3af94a98e329ad90fb68213a98a8e9ae61d9"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtspeech.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "88d679c94631fa7b7e7bdc5ba043bdfaf988414384d37b904ce57565fe3120eb",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "88d679c94631fa7b7e7bdc5ba043bdfaf988414384d37b904ce57565fe3120eb"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtsvg.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "824ab0abaa262834890ccb93e52523ca6cbede917e4eede0ffc49d90c61f6ba8",
+        "size_in_bytes": 81,
+        "sha256_in_prefix": "824ab0abaa262834890ccb93e52523ca6cbede917e4eede0ffc49d90c61f6ba8"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qttools.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "2536c87a8d3376f102a3f174769b9f8f73a1555f45a795839a58f2a1d0179c54",
+        "size_in_bytes": 83,
+        "sha256_in_prefix": "2536c87a8d3376f102a3f174769b9f8f73a1555f45a795839a58f2a1d0179c54"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtvirtualkeyboard.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "e40c80c1505813bf74e5ee2bd4d0447692d6e664eda392ff32ceca20314982ca",
+        "size_in_bytes": 93,
+        "sha256_in_prefix": "e40c80c1505813bf74e5ee2bd4d0447692d6e664eda392ff32ceca20314982ca"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwayland.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "52ddc15e51387b56d20a555737ad5a262c7cc5c26c275977b60d11f82de6edab",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "52ddc15e51387b56d20a555737ad5a262c7cc5c26c275977b60d11f82de6edab"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwebchannel.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "b5cff229c27c23f26fa71d76d087235d787a5633e130b0980d93d5e3eafbe7dc",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "b5cff229c27c23f26fa71d76d087235d787a5633e130b0980d93d5e3eafbe7dc"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwebengine.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "6325004ccf0efec99dda1302bcb60c52966c5d3ef20b85f4827cf357336ac147",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "6325004ccf0efec99dda1302bcb60c52966c5d3ef20b85f4827cf357336ac147"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwebsockets.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "3a2915bdb2ddf497be8164000404b6e0c6917b1736930f6d758d642242beb497",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "3a2915bdb2ddf497be8164000404b6e0c6917b1736930f6d758d642242beb497"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwebview.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "b5be34461caa2f8021997eee7e0f3501a191be6f51997c9a7140a8c2dade7300",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "b5be34461caa2f8021997eee7e0f3501a191be6f51997c9a7140a8c2dade7300"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtwinextras.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "57315288a0ec99a39edc3075445f6c1f2ea6844746ce50312c836de3dcb95fe7",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "57315288a0ec99a39edc3075445f6c1f2ea6844746ce50312c836de3dcb95fe7"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtx11extras.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "02facfd2316ed1b9bceed99a1fe068e5a75044af2b7b088f69cafb48bfa8db36",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "02facfd2316ed1b9bceed99a1fe068e5a75044af2b7b088f69cafb48bfa8db36"
+      },
+      {
+        "_path": "Library/share/doc/qt6/config/exampleurl-qtxmlpatterns.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "746f81030d5e885667eb3f433db1bea493fcaf54c0390c4a560bc3d141ec9ebb",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "746f81030d5e885667eb3f433db1bea493fcaf54c0390c4a560bc3d141ec9ebb"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/compat.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "7bcfb31d8a24c647e9b1223315a493e7e6734e92b90347b4239d3c7a8aa0d5bb",
+        "size_in_bytes": 454,
+        "sha256_in_prefix": "7bcfb31d8a24c647e9b1223315a493e7e6734e92b90347b4239d3c7a8aa0d5bb"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/config.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "eae45541f15faf83510f897039ceb98bfe0670a72f1e2a0af3dfbc3eb670cd2b",
+        "size_in_bytes": 1210,
+        "sha256_in_prefix": "eae45541f15faf83510f897039ceb98bfe0670a72f1e2a0af3dfbc3eb670cd2b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/cpp-doc-macros.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "1e88285fb94d5ac5ba1bf70a154d0e2726ac0f167b7fb69f1608749676681d27",
+        "size_in_bytes": 2364,
+        "sha256_in_prefix": "1e88285fb94d5ac5ba1bf70a154d0e2726ac0f167b7fb69f1608749676681d27"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "00604a00230a18aa1cce364b216b846c746012d2af9c981186ee56a177ba5aca",
+        "size_in_bytes": 61,
+        "sha256_in_prefix": "00604a00230a18aa1cce364b216b846c746012d2af9c981186ee56a177ba5aca"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites/external-resources.qdoc",
+        "path_type": "hardlink",
+        "sha256": "078313cbfd89cf9da8b13fca5cbf457a2337116ddeff76505a51069edd3df0a2",
+        "size_in_bytes": 11031,
+        "sha256_in_prefix": "078313cbfd89cf9da8b13fca5cbf457a2337116ddeff76505a51069edd3df0a2"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites/qt-webpages.qdoc",
+        "path_type": "hardlink",
+        "sha256": "e64561cf3ddedd76818e31e9e3cff61abeb2964031d2a33e0289e5023145a024",
+        "size_in_bytes": 2335,
+        "sha256_in_prefix": "e64561cf3ddedd76818e31e9e3cff61abeb2964031d2a33e0289e5023145a024"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites/qtcreator.qdoc",
+        "path_type": "hardlink",
+        "sha256": "ce23ead1070f885587ea582cca41b65889a33484af71df5bad5e4f5f5fa81b9c",
+        "size_in_bytes": 54060,
+        "sha256_in_prefix": "ce23ead1070f885587ea582cca41b65889a33484af71df5bad5e4f5f5fa81b9c"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites/qtdesignstudio.qdoc",
+        "path_type": "hardlink",
+        "sha256": "94f7ca62f2f85c63e00bf9c41ddaa0122f4443269f0f221d6e8e76e37e7d4255",
+        "size_in_bytes": 22900,
+        "sha256_in_prefix": "94f7ca62f2f85c63e00bf9c41ddaa0122f4443269f0f221d6e8e76e37e7d4255"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/externalsites/rfc.qdoc",
+        "path_type": "hardlink",
+        "sha256": "d6a33961b872a28cb4a78976714acaefaa9d4142c72ef302339665f6b61f3fa7",
+        "size_in_bytes": 3664,
+        "sha256_in_prefix": "d6a33961b872a28cb4a78976714acaefaa9d4142c72ef302339665f6b61f3fa7"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/fileextensions.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "fd0906412ce391e4f7ae5318434587908973b944b958da3f6c32c82d30740327",
+        "size_in_bytes": 376,
+        "sha256_in_prefix": "fd0906412ce391e4f7ae5318434587908973b944b958da3f6c32c82d30740327"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/grid.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "55618e26877aba3150c8951337402f2fdbf5932347b85b492b24b48676dc4a52",
+        "size_in_bytes": 1562,
+        "sha256_in_prefix": "55618e26877aba3150c8951337402f2fdbf5932347b85b492b24b48676dc4a52"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/html-config.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "503bb1b26e9771069a94c5e5f018316178197ddc86b886c3ebfb1968e1864a06",
+        "size_in_bytes": 1137,
+        "sha256_in_prefix": "503bb1b26e9771069a94c5e5f018316178197ddc86b886c3ebfb1968e1864a06"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/html-footer-online.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "7505864b5f95f9b1e6be5aaa0b0d668838802b1f6b723e0d04567a6b2086a455",
+        "size_in_bytes": 9808,
+        "sha256_in_prefix": "7505864b5f95f9b1e6be5aaa0b0d668838802b1f6b723e0d04567a6b2086a455"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/html-footer.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "57cb7caa057fb5c8b81359558feafb6f71fd38b26c66b328e76160a08a8d8af7",
+        "size_in_bytes": 1060,
+        "sha256_in_prefix": "57cb7caa057fb5c8b81359558feafb6f71fd38b26c66b328e76160a08a8d8af7"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/html-header-offline.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "82d2e258d8615aeaa7183c085b33e3ecfb05dd66be1cff63a3fd05ca38b0d25b",
+        "size_in_bytes": 970,
+        "sha256_in_prefix": "82d2e258d8615aeaa7183c085b33e3ecfb05dd66be1cff63a3fd05ca38b0d25b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/html-header-online.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "fdff6e237a076a1d6d378aadb0e8e1a3403976f6f400b6889149848776d621d1",
+        "size_in_bytes": 6986,
+        "sha256_in_prefix": "fdff6e237a076a1d6d378aadb0e8e1a3403976f6f400b6889149848776d621d1"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/htmltabs.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "d70de803abed3a0d6652b9f64cbb7636c6ec4c8f31b2fa8b3cda455a8e15c7e1",
+        "size_in_bytes": 1916,
+        "sha256_in_prefix": "d70de803abed3a0d6652b9f64cbb7636c6ec4c8f31b2fa8b3cda455a8e15c7e1"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes-online/search.qdoc",
+        "path_type": "hardlink",
+        "sha256": "6213911a1e525f8d6348a4456e1bde07524e4fa37a430682b315dfb4fe84f224",
+        "size_in_bytes": 470,
+        "sha256_in_prefix": "6213911a1e525f8d6348a4456e1bde07524e4fa37a430682b315dfb4fe84f224"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes/cli-build-cmake.qdocinc",
+        "path_type": "hardlink",
+        "sha256": "ae1c86bfd9fb1207f75f405721d91b8389d39bec7ec55e29d002caee063f4d24",
+        "size_in_bytes": 1407,
+        "sha256_in_prefix": "ae1c86bfd9fb1207f75f405721d91b8389d39bec7ec55e29d002caee063f4d24"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes/corelib/port-from-qregexp.qdocinc",
+        "path_type": "hardlink",
+        "sha256": "9c290d0830817c00da425184e295070a962015766c0bc9bc658609eb417be980",
+        "size_in_bytes": 7904,
+        "sha256_in_prefix": "9c290d0830817c00da425184e295070a962015766c0bc9bc658609eb417be980"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes/examples-run.qdocinc",
+        "path_type": "hardlink",
+        "sha256": "d6a389e33e731059befa7c302e427bfb58c911bb0667547b5276b59f55758add",
+        "size_in_bytes": 232,
+        "sha256_in_prefix": "d6a389e33e731059befa7c302e427bfb58c911bb0667547b5276b59f55758add"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes/module-use.qdocinc",
+        "path_type": "hardlink",
+        "sha256": "eac6d18a5b4e1519bb8d39ab3e4bb1c1af3a20bc2af2e76f621a719c4cf9daed",
+        "size_in_bytes": 1899,
+        "sha256_in_prefix": "eac6d18a5b4e1519bb8d39ab3e4bb1c1af3a20bc2af2e76f621a719c4cf9daed"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/includes/standardpath/functiondocs.qdocinc",
+        "path_type": "hardlink",
+        "sha256": "4b6ea03e1df6d7950597491da7838dedc4e37b93bcadedbf7df7235f930c9c52",
+        "size_in_bytes": 3759,
+        "sha256_in_prefix": "4b6ea03e1df6d7950597491da7838dedc4e37b93bcadedbf7df7235f930c9c52"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/macros-online.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "c623e94ccc5adbbc640433eda7bda567dcc910a9c049bd2b99902e06278c4b2c",
+        "size_in_bytes": 579,
+        "sha256_in_prefix": "c623e94ccc5adbbc640433eda7bda567dcc910a9c049bd2b99902e06278c4b2c"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/macros.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "2717df9b98cff8f7feb4bbc1e3c655acb7fd3da5d3f03042a3ecde9a1c353e99",
+        "size_in_bytes": 8492,
+        "sha256_in_prefix": "2717df9b98cff8f7feb4bbc1e3c655acb7fd3da5d3f03042a3ecde9a1c353e99"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/manifest-meta.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "508b4bbfb75a403819926c6d90292787dfa1d1f6d88eee49f246a5fdca9437b9",
+        "size_in_bytes": 15392,
+        "sha256_in_prefix": "508b4bbfb75a403819926c6d90292787dfa1d1f6d88eee49f246a5fdca9437b9"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-cpp-defines.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "802d32fc49cf90b5e32583de77e7fc743529168c6433459bb09db014dea9d668",
+        "size_in_bytes": 1306,
+        "sha256_in_prefix": "802d32fc49cf90b5e32583de77e7fc743529168c6433459bb09db014dea9d668"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-html-templates-offline-simple.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "482b57e391e05683e753794a33991287d0f1c370dbe0ae79a4e6522454da460c",
+        "size_in_bytes": 1204,
+        "sha256_in_prefix": "482b57e391e05683e753794a33991287d0f1c370dbe0ae79a4e6522454da460c"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-html-templates-offline.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "dfcf0e1c7d84896a6420dc93c97eb8da64379262cf2f8f5d85036263792c43ef",
+        "size_in_bytes": 1623,
+        "sha256_in_prefix": "dfcf0e1c7d84896a6420dc93c97eb8da64379262cf2f8f5d85036263792c43ef"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-html-templates-online.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "c8b6a08f06803369059a233d73a4225550caea0364c11e1d35cf55c9b23a92d3",
+        "size_in_bytes": 365,
+        "sha256_in_prefix": "c8b6a08f06803369059a233d73a4225550caea0364c11e1d35cf55c9b23a92d3"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-module-defaults-offline.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "6d2cc02a7b41f2f5392bc81b14d14ceae77677ea3086f4de97e84d0987b75085",
+        "size_in_bytes": 584,
+        "sha256_in_prefix": "6d2cc02a7b41f2f5392bc81b14d14ceae77677ea3086f4de97e84d0987b75085"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-module-defaults-online-commercial.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "51270f6c3ce7b9f112c6fd4b2087227c168084170a8c3b1e0f7d4f4d7ecc3fb0",
+        "size_in_bytes": 1088,
+        "sha256_in_prefix": "51270f6c3ce7b9f112c6fd4b2087227c168084170a8c3b1e0f7d4f4d7ecc3fb0"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-module-defaults-online.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "3cae8487c62d30ea367c797573801751d32be1a0fb7d5b0617eddb5709f9973a",
+        "size_in_bytes": 1473,
+        "sha256_in_prefix": "3cae8487c62d30ea367c797573801751d32be1a0fb7d5b0617eddb5709f9973a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/qt-module-defaults.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "ee8059937c02a177cd167715a752f30c202540c56196447d86e03d1cc4343173",
+        "size_in_bytes": 311,
+        "sha256_in_prefix": "ee8059937c02a177cd167715a752f30c202540c56196447d86e03d1cc4343173"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/snippets/code/doc_src_port_from_qregexp.cpp",
+        "path_type": "hardlink",
+        "sha256": "8838b091ad619a7627b32e589dab4014f462388c9e021973bb3fe1673a223d4f",
+        "size_in_bytes": 1868,
+        "sha256_in_prefix": "8838b091ad619a7627b32e589dab4014f462388c9e021973bb3fe1673a223d4f"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-dark_gradient.png",
+        "path_type": "hardlink",
+        "sha256": "105a41570caf844a9d904f9e5489217de6eb427193a78c1cba980e51de88e526",
+        "size_in_bytes": 1032,
+        "sha256_in_prefix": "105a41570caf844a9d904f9e5489217de6eb427193a78c1cba980e51de88e526"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-footer-bg.jpg",
+        "path_type": "hardlink",
+        "sha256": "322165d453aec15ebb8120f9ae7f54478787120735b25e6e2e361d1529fc4266",
+        "size_in_bytes": 3843,
+        "sha256_in_prefix": "322165d453aec15ebb8120f9ae7f54478787120735b25e6e2e361d1529fc4266"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-footer_shadow.png",
+        "path_type": "hardlink",
+        "sha256": "e996b4e5f2483f871a9e7ad311828ba9edb433264d70bd81e98122254ea6453b",
+        "size_in_bytes": 3181,
+        "sha256_in_prefix": "e996b4e5f2483f871a9e7ad311828ba9edb433264d70bd81e98122254ea6453b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-gradient.png",
+        "path_type": "hardlink",
+        "sha256": "0ddafd7312e2cbee751f21d3bd95b00594a8fb964852e4a05fc206370bd0dcd1",
+        "size_in_bytes": 956,
+        "sha256_in_prefix": "0ddafd7312e2cbee751f21d3bd95b00594a8fb964852e4a05fc206370bd0dcd1"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-header-bg.jpg",
+        "path_type": "hardlink",
+        "sha256": "3a3cd7391baf291c6516b6ccf75399a0c9cde3473bd29d9f5f5a3f7bb1426f2b",
+        "size_in_bytes": 11264,
+        "sha256_in_prefix": "3a3cd7391baf291c6516b6ccf75399a0c9cde3473bd29d9f5f5a3f7bb1426f2b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/Qt-logo.png",
+        "path_type": "hardlink",
+        "sha256": "ee90b7e6dcac245e5bee4907fde12ff37e9a77418c8fc217cfb6f9577aafc4b2",
+        "size_in_bytes": 2425,
+        "sha256_in_prefix": "ee90b7e6dcac245e5bee4907fde12ff37e9a77418c8fc217cfb6f9577aafc4b2"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/arrow.png",
+        "path_type": "hardlink",
+        "sha256": "607f6b2a66760be49d621e19a6164eb9d3487f12fc148382e07b7f598366b3f3",
+        "size_in_bytes": 1071,
+        "sha256_in_prefix": "607f6b2a66760be49d621e19a6164eb9d3487f12fc148382e07b7f598366b3f3"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/arrow_bc.png",
+        "path_type": "hardlink",
+        "sha256": "607f6b2a66760be49d621e19a6164eb9d3487f12fc148382e07b7f598366b3f3",
+        "size_in_bytes": 1071,
+        "sha256_in_prefix": "607f6b2a66760be49d621e19a6164eb9d3487f12fc148382e07b7f598366b3f3"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/arrow_down.png",
+        "path_type": "hardlink",
+        "sha256": "05ae56d617c285b9d291acf4c98da2a2ccfd89df2597c02dcca03f73ff378b42",
+        "size_in_bytes": 177,
+        "sha256_in_prefix": "05ae56d617c285b9d291acf4c98da2a2ccfd89df2597c02dcca03f73ff378b42"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bg_l.png",
+        "path_type": "hardlink",
+        "sha256": "9f0d4003c45856bf21cbc8330ec24111af120ef9a500c276ebb20c195d23cb1a",
+        "size_in_bytes": 100,
+        "sha256_in_prefix": "9f0d4003c45856bf21cbc8330ec24111af120ef9a500c276ebb20c195d23cb1a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bg_l_blank.png",
+        "path_type": "hardlink",
+        "sha256": "35b1c78d4650e76d61c8f0b9fe009a79e325e7560122fcbecbc7901a100f37f3",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "35b1c78d4650e76d61c8f0b9fe009a79e325e7560122fcbecbc7901a100f37f3"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bg_ll_blank.png",
+        "path_type": "hardlink",
+        "sha256": "16f288272a880642af3adc84897c1f194be55f247f7b82b9ba11dee3b3daecab",
+        "size_in_bytes": 320,
+        "sha256_in_prefix": "16f288272a880642af3adc84897c1f194be55f247f7b82b9ba11dee3b3daecab"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bg_r.png",
+        "path_type": "hardlink",
+        "sha256": "4ebe33039c96d3ee9d31a0e6051faf9659bf53d40ce0153a0114021be59946ce",
+        "size_in_bytes": 96,
+        "sha256_in_prefix": "4ebe33039c96d3ee9d31a0e6051faf9659bf53d40ce0153a0114021be59946ce"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bg_ul_blank.png",
+        "path_type": "hardlink",
+        "sha256": "fcc1189e0f1d9952426ca04241caa772d8e9b31e0524fbd2bf7b53f79ef5f0fb",
+        "size_in_bytes": 304,
+        "sha256_in_prefix": "fcc1189e0f1d9952426ca04241caa772d8e9b31e0524fbd2bf7b53f79ef5f0fb"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bgrContent.png",
+        "path_type": "hardlink",
+        "sha256": "32aa1c0d48132615c8921052bca5c17c405142ada1784ad7ad193e4cd5f87896",
+        "size_in_bytes": 149,
+        "sha256_in_prefix": "32aa1c0d48132615c8921052bca5c17c405142ada1784ad7ad193e4cd5f87896"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/blu_dot.png",
+        "path_type": "hardlink",
+        "sha256": "7f4f4d977f571da90671968e412bd29db1f1efa335aaa6752f370e3472bf5707",
+        "size_in_bytes": 168,
+        "sha256_in_prefix": "7f4f4d977f571da90671968e412bd29db1f1efa335aaa6752f370e3472bf5707"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/box_bg.png",
+        "path_type": "hardlink",
+        "sha256": "611e2c5b7638c8f258d05e2e0110a327970850452a179e5194d5fe7a7d278b0a",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "611e2c5b7638c8f258d05e2e0110a327970850452a179e5194d5fe7a7d278b0a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/breadcrumb.png",
+        "path_type": "hardlink",
+        "sha256": "cb98023e4d8eed31696e6febe729687b6ab263befab2ab2f505e73d507d541b5",
+        "size_in_bytes": 134,
+        "sha256_in_prefix": "cb98023e4d8eed31696e6febe729687b6ab263befab2ab2f505e73d507d541b5"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/btn_next.png",
+        "path_type": "hardlink",
+        "sha256": "0c4151ddc486972d7608e1bbc454bd54f66513cc8e70a490f263b28de12d8731",
+        "size_in_bytes": 695,
+        "sha256_in_prefix": "0c4151ddc486972d7608e1bbc454bd54f66513cc8e70a490f263b28de12d8731"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/btn_prev.png",
+        "path_type": "hardlink",
+        "sha256": "95a8b2eda14c743c0ba85356bdf1363fec0c1a05eee61d4c0c17a75599711751",
+        "size_in_bytes": 687,
+        "sha256_in_prefix": "95a8b2eda14c743c0ba85356bdf1363fec0c1a05eee61d4c0c17a75599711751"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bullet_dn.png",
+        "path_type": "hardlink",
+        "sha256": "caca8e8597829bca12ca7234642f6dea9ef160651ac74fce61b4cffb89a62d8a",
+        "size_in_bytes": 230,
+        "sha256_in_prefix": "caca8e8597829bca12ca7234642f6dea9ef160651ac74fce61b4cffb89a62d8a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bullet_gt.png",
+        "path_type": "hardlink",
+        "sha256": "07ba2598667536c097c42456780cd452ba83cda1ec3b570c73af9ac945f28631",
+        "size_in_bytes": 124,
+        "sha256_in_prefix": "07ba2598667536c097c42456780cd452ba83cda1ec3b570c73af9ac945f28631"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bullet_sq.png",
+        "path_type": "hardlink",
+        "sha256": "bba29f8c0f23e2b33d55c4fab7bf6d94930b2c7818d6a37d55c0e1946c0f24b3",
+        "size_in_bytes": 74,
+        "sha256_in_prefix": "bba29f8c0f23e2b33d55c4fab7bf6d94930b2c7818d6a37d55c0e1946c0f24b3"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/bullet_up.png",
+        "path_type": "hardlink",
+        "sha256": "1ecb7e7d4577770bd626be99e70f985f3d223d6f7c05faf97627be8778059445",
+        "size_in_bytes": 210,
+        "sha256_in_prefix": "1ecb7e7d4577770bd626be99e70f985f3d223d6f7c05faf97627be8778059445"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/feedbackground.png",
+        "path_type": "hardlink",
+        "sha256": "51d1bb5ce5d85dcac867cf1226baf3e6693afab5a65355b502b9fc5c411837a4",
+        "size_in_bytes": 263,
+        "sha256_in_prefix": "51d1bb5ce5d85dcac867cf1226baf3e6693afab5a65355b502b9fc5c411837a4"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/header_bg.png",
+        "path_type": "hardlink",
+        "sha256": "2aa1401419ee6bbed3c2c1dcb01fedfc0651abd075da173d1ac10fb91e28067d",
+        "size_in_bytes": 114,
+        "sha256_in_prefix": "2aa1401419ee6bbed3c2c1dcb01fedfc0651abd075da173d1ac10fb91e28067d"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/home.png",
+        "path_type": "hardlink",
+        "sha256": "bce73b47e9e5c7a90121ee8414046b380b0c84144194f3fc493d37025661215e",
+        "size_in_bytes": 1076,
+        "sha256_in_prefix": "bce73b47e9e5c7a90121ee8414046b380b0c84144194f3fc493d37025661215e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/horBar.png",
+        "path_type": "hardlink",
+        "sha256": "f005522a00ff392d4dd58dbb09f258882245ba63b98d61604aa2b4bb999e7496",
+        "size_in_bytes": 2807,
+        "sha256_in_prefix": "f005522a00ff392d4dd58dbb09f258882245ba63b98d61604aa2b4bb999e7496"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/ico_out.png",
+        "path_type": "hardlink",
+        "sha256": "c9901b1ec9cc2569c1f43b679e715b6aa3bf28c86575de539f6203ec3a059410",
+        "size_in_bytes": 388,
+        "sha256_in_prefix": "c9901b1ec9cc2569c1f43b679e715b6aa3bf28c86575de539f6203ec3a059410"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/logo.png",
+        "path_type": "hardlink",
+        "sha256": "4bbe72713fa329c43b762b583d2933895a50c9b135e5b5f632574b306ca19ba1",
+        "size_in_bytes": 2370,
+        "sha256_in_prefix": "4bbe72713fa329c43b762b583d2933895a50c9b135e5b5f632574b306ca19ba1"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/page.png",
+        "path_type": "hardlink",
+        "sha256": "592b3e2153045496f04dfda72fffec66617ad3b0bae478ca84b1b083bdc79c0b",
+        "size_in_bytes": 3102,
+        "sha256_in_prefix": "592b3e2153045496f04dfda72fffec66617ad3b0bae478ca84b1b083bdc79c0b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/page_bg.png",
+        "path_type": "hardlink",
+        "sha256": "093e9598f8b5e3032dd426b340923a210cd1282dd052b337468ddd05131380de",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "093e9598f8b5e3032dd426b340923a210cd1282dd052b337468ddd05131380de"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/spinner.gif",
+        "path_type": "hardlink",
+        "sha256": "1d454c4bb51bb78f82f9bcbb48b204f9a53db8d214dae02d1f7c7273822abaa5",
+        "size_in_bytes": 2037,
+        "sha256_in_prefix": "1d454c4bb51bb78f82f9bcbb48b204f9a53db8d214dae02d1f7c7273822abaa5"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/images/sprites-combined.png",
+        "path_type": "hardlink",
+        "sha256": "79be67ef6e8b4f6dfa894f7d3cf1d2a69988c6ede0844af6b75d3b66f66e3488",
+        "size_in_bytes": 53964,
+        "sha256_in_prefix": "79be67ef6e8b4f6dfa894f7d3cf1d2a69988c6ede0844af6b75d3b66f66e3488"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/scripts/extras.js",
+        "path_type": "hardlink",
+        "sha256": "c4b9267be24584ebc73833422f55cd3ec2caa69e0935b107334a5eecbd49a21b",
+        "size_in_bytes": 2540,
+        "sha256_in_prefix": "c4b9267be24584ebc73833422f55cd3ec2caa69e0935b107334a5eecbd49a21b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/scripts/main.js",
+        "path_type": "hardlink",
+        "sha256": "a0b090a1ce644cb323ce6e99dc36dc00cfa1eaacda114d99bef80ab774fb5f10",
+        "size_in_bytes": 8922,
+        "sha256_in_prefix": "a0b090a1ce644cb323ce6e99dc36dc00cfa1eaacda114d99bef80ab774fb5f10"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/cookie-confirm.css",
+        "path_type": "hardlink",
+        "sha256": "b7a2f0b3ec105ae7aeaed8621babeb7c9cb132a2d84ed4817224c960ca363046",
+        "size_in_bytes": 9037,
+        "sha256_in_prefix": "b7a2f0b3ec105ae7aeaed8621babeb7c9cb132a2d84ed4817224c960ca363046"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/cookiebar-x.png",
+        "path_type": "hardlink",
+        "sha256": "7785657e0faca85f5f311feb44d8362092f31d3a39e70e926c2f3eb67323f867",
+        "size_in_bytes": 3680,
+        "sha256_in_prefix": "7785657e0faca85f5f311feb44d8362092f31d3a39e70e926c2f3eb67323f867"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/doc_search.png",
+        "path_type": "hardlink",
+        "sha256": "e380d8c12499aa4ac9db3eb78d4834a7d23a0ade30a974e6e5f63622f4b2ea47",
+        "size_in_bytes": 2151,
+        "sha256_in_prefix": "e380d8c12499aa4ac9db3eb78d4834a7d23a0ade30a974e6e5f63622f4b2ea47"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/gsc.css",
+        "path_type": "hardlink",
+        "sha256": "e6e529d3c6cb3cb98434ccc7c9666399e2685180cbd803d29d10412da3a81fda",
+        "size_in_bytes": 4933,
+        "sha256_in_prefix": "e6e529d3c6cb3cb98434ccc7c9666399e2685180cbd803d29d10412da3a81fda"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/htmltabs.css",
+        "path_type": "hardlink",
+        "sha256": "bd71f3f423f37a731f5b14ef5860edbbc38d1029ac006b0eeca403ff13292119",
+        "size_in_bytes": 1081,
+        "sha256_in_prefix": "bd71f3f423f37a731f5b14ef5860edbbc38d1029ac006b0eeca403ff13292119"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/icomoon.eot",
+        "path_type": "hardlink",
+        "sha256": "b5758b47352a4224470bcd3a6c66436aae8b39c9bb00070f4717e2ba4740b7ea",
+        "size_in_bytes": 4624,
+        "sha256_in_prefix": "b5758b47352a4224470bcd3a6c66436aae8b39c9bb00070f4717e2ba4740b7ea"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/icomoon.svg",
+        "path_type": "hardlink",
+        "sha256": "16515e19d76e3556672db8f4c490ab3a7645189a3f392cb939be33c0d470e2aa",
+        "size_in_bytes": 10592,
+        "sha256_in_prefix": "16515e19d76e3556672db8f4c490ab3a7645189a3f392cb939be33c0d470e2aa"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/icomoon.ttf",
+        "path_type": "hardlink",
+        "sha256": "bc48f82c01e68db8159387ad7ad636e5fe65c8978fda9ea8554f9bac92098193",
+        "size_in_bytes": 4460,
+        "sha256_in_prefix": "bc48f82c01e68db8159387ad7ad636e5fe65c8978fda9ea8554f9bac92098193"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/icomoon.woff",
+        "path_type": "hardlink",
+        "sha256": "18bd9d920e74c92b1018e0e885035d62c2c20387bbcbbadae111e0e1f7d5e13a",
+        "size_in_bytes": 4536,
+        "sha256_in_prefix": "18bd9d920e74c92b1018e0e885035d62c2c20387bbcbbadae111e0e1f7d5e13a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/list_arrow.png",
+        "path_type": "hardlink",
+        "sha256": "b914bab09fe59119e8edf4d4abc8023ba3c9ac0aded4f8eb6a9379b3b6642e93",
+        "size_in_bytes": 236,
+        "sha256_in_prefix": "b914bab09fe59119e8edf4d4abc8023ba3c9ac0aded4f8eb6a9379b3b6642e93"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/list_expand.png",
+        "path_type": "hardlink",
+        "sha256": "5aeebe3ac150856b694bb52be4f5faf065339007ef516193bac64eb28f6658ed",
+        "size_in_bytes": 710,
+        "sha256_in_prefix": "5aeebe3ac150856b694bb52be4f5faf065339007ef516193bac64eb28f6658ed"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/offline-dark.css",
+        "path_type": "hardlink",
+        "sha256": "89980db0335c5060c55db1a9a46adcb0477284b8264898b5f5360b6fbf7fe72c",
+        "size_in_bytes": 12179,
+        "sha256_in_prefix": "89980db0335c5060c55db1a9a46adcb0477284b8264898b5f5360b6fbf7fe72c"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/offline-simple.css",
+        "path_type": "hardlink",
+        "sha256": "3ed47746d90d91807118e0930de60394ab16d16844106e69dfc46b4536d5171b",
+        "size_in_bytes": 1711,
+        "sha256_in_prefix": "3ed47746d90d91807118e0930de60394ab16d16844106e69dfc46b4536d5171b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/offline.css",
+        "path_type": "hardlink",
+        "sha256": "f6fa693a4f9cb40251d5476b2e790e433c1727482b41872ddabc567664d9c92a",
+        "size_in_bytes": 12766,
+        "sha256_in_prefix": "f6fa693a4f9cb40251d5476b2e790e433c1727482b41872ddabc567664d9c92a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/online.css",
+        "path_type": "hardlink",
+        "sha256": "1e4b0de02e8d3d22ffa56d0358b389ecbd9a89ab483ddc460fb474e7ae4c9135",
+        "size_in_bytes": 32918,
+        "sha256_in_prefix": "1e4b0de02e8d3d22ffa56d0358b389ecbd9a89ab483ddc460fb474e7ae4c9135"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/tech_preview.svg",
+        "path_type": "hardlink",
+        "sha256": "1624c33240d3950ecea899887f31f46ef53a158f8fd47baf8893886b60512fce",
+        "size_in_bytes": 704,
+        "sha256_in_prefix": "1624c33240d3950ecea899887f31f46ef53a158f8fd47baf8893886b60512fce"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/template/style/theqtcompany.png",
+        "path_type": "hardlink",
+        "sha256": "8f8a7bf4ee956e66722db4b6209dfe4ced456940f3b5906a627d802d5cedf89e",
+        "size_in_bytes": 31759,
+        "sha256_in_prefix": "8f8a7bf4ee956e66722db4b6209dfe4ced456940f3b5906a627d802d5cedf89e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/README.md",
+        "path_type": "hardlink",
+        "sha256": "e656957c889755a06e79f79d0d4898cd4b120a827c248605c6fba1e1b718e412",
+        "size_in_bytes": 1352,
+        "sha256_in_prefix": "e656957c889755a06e79f79d0d4898cd4b120a827c248605c6fba1e1b718e412"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/api-reference.png",
+        "path_type": "hardlink",
+        "sha256": "53e3a897f4fb06d1329ac96b9aa851c32be8f16f7cbed2365fd65f3af6609cc1",
+        "size_in_bytes": 5796,
+        "sha256_in_prefix": "53e3a897f4fb06d1329ac96b9aa851c32be8f16f7cbed2365fd65f3af6609cc1"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/app-development.png",
+        "path_type": "hardlink",
+        "sha256": "9c207a452b33e07232c8ddf62611c925e4a0043915e6da18728452ee5a5d4653",
+        "size_in_bytes": 6325,
+        "sha256_in_prefix": "9c207a452b33e07232c8ddf62611c925e4a0043915e6da18728452ee5a5d4653"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/build-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "bf5fd5a0fbd6bd7a5f6550a897eb3487bc4a81e4b093a9b2dd2be5f596a17e9e",
+        "size_in_bytes": 1718,
+        "sha256_in_prefix": "bf5fd5a0fbd6bd7a5f6550a897eb3487bc4a81e4b093a9b2dd2be5f596a17e9e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/demo-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "91b6338e3036e58d0929aff16c7f4f0dd23b2ed691f443a094c5e2a33d31cf3a",
+        "size_in_bytes": 978,
+        "sha256_in_prefix": "91b6338e3036e58d0929aff16c7f4f0dd23b2ed691f443a094c5e2a33d31cf3a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/folder-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "1921be42b91031b04fe1f3fcfb973222e1b8e190ba617ac544eb679582cf011e",
+        "size_in_bytes": 472,
+        "sha256_in_prefix": "1921be42b91031b04fe1f3fcfb973222e1b8e190ba617ac544eb679582cf011e"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/getting-started.png",
+        "path_type": "hardlink",
+        "sha256": "eb62768ab6a75db6290d6630aa0fa0bb6bef64a87a177c72edbcffa925404b06",
+        "size_in_bytes": 4708,
+        "sha256_in_prefix": "eb62768ab6a75db6290d6630aa0fa0bb6bef64a87a177c72edbcffa925404b06"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/ide.png",
+        "path_type": "hardlink",
+        "sha256": "989d015d961341e94d17e51cfbb069353b617f8da86b150b898a10e5ee3a8117",
+        "size_in_bytes": 5469,
+        "sha256_in_prefix": "989d015d961341e94d17e51cfbb069353b617f8da86b150b898a10e5ee3a8117"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/installation.png",
+        "path_type": "hardlink",
+        "sha256": "8209425852b64625ead1acb32f3143f1966f8288bcaeab72abe5195cb608554a",
+        "size_in_bytes": 4409,
+        "sha256_in_prefix": "8209425852b64625ead1acb32f3143f1966f8288bcaeab72abe5195cb608554a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/paste_general-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "4028d093ca06568d8c5be6cbc7fe33d69942e253636d13115de76d84cbbfe18d",
+        "size_in_bytes": 409,
+        "sha256_in_prefix": "4028d093ca06568d8c5be6cbc7fe33d69942e253636d13115de76d84cbbfe18d"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/platform-and-toolchain.png",
+        "path_type": "hardlink",
+        "sha256": "3b34c50190dab6c6a6baaca84bdc6095d6cfcefdf69d373a6273f25c19f9e3c4",
+        "size_in_bytes": 5039,
+        "sha256_in_prefix": "3b34c50190dab6c6a6baaca84bdc6095d6cfcefdf69d373a6273f25c19f9e3c4"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/settings-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "cda35ff3c1dc427465e320531cdf3d6c301a85b8e826f06a79988ec5393a42dc",
+        "size_in_bytes": 2168,
+        "sha256_in_prefix": "cda35ff3c1dc427465e320531cdf3d6c301a85b8e826f06a79988ec5393a42dc"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/tutorials.png",
+        "path_type": "hardlink",
+        "sha256": "35aa19a7e4bac74888d8173d3791adc8527c417edd2396134c33e9f96034c4d2",
+        "size_in_bytes": 4080,
+        "sha256_in_prefix": "35aa19a7e4bac74888d8173d3791adc8527c417edd2396134c33e9f96034c4d2"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/images/web-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "cc182d11cc72bd7d5c1f130d99cd37dd44825a99225488a7e6c7d674b7cf727a",
+        "size_in_bytes": 848,
+        "sha256_in_prefix": "cc182d11cc72bd7d5c1f130d99cd37dd44825a99225488a7e6c7d674b7cf727a"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/tools-doc-front-page/tool-name.qdoc",
+        "path_type": "hardlink",
+        "sha256": "c45ed9498436092e59d8048a32f02872206fcff35fc1588b0b8dfd7eb214bc0b",
+        "size_in_bytes": 2136,
+        "sha256_in_prefix": "c45ed9498436092e59d8048a32f02872206fcff35fc1588b0b8dfd7eb214bc0b"
+      },
+      {
+        "_path": "Library/share/doc/qt6/global/warninglimit.qdocconf",
+        "path_type": "hardlink",
+        "sha256": "658aadc381b9bced1faea946d311194763b5350c1c301b6b9ebfdb1d22214efe",
+        "size_in_bytes": 247,
+        "sha256_in_prefix": "658aadc381b9bced1faea946d311194763b5350c1c301b6b9ebfdb1d22214efe"
+      },
+      {
+        "_path": "Library/share/qt6/config.summary",
+        "path_type": "hardlink",
+        "sha256": "1d5da4f7d913dd6895fa796d6eb40722966fff1affbd56158128a5c545fd55d8",
+        "size_in_bytes": 8539,
+        "sha256_in_prefix": "1d5da4f7d913dd6895fa796d6eb40722966fff1affbd56158128a5c545fd55d8"
+      },
+      {
+        "_path": "qt6.conf",
+        "prefix_placeholder": "C:/miniconda3/conda-bld/qtbase_1763043044741/_h_env",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e0a6354234de75b1ed01c317b7998c4fc9bf590fe34615244c6c6d60d0aad760",
+        "size_in_bytes": 1836,
+        "sha256_in_prefix": "b216abc9961058866121a06b81f558fa0a27e86f40f4415ae07d4bf9eace4ee5"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\qtbase-6.9.2-h06bae2a_5",
+    "type": 1
+  }
+}

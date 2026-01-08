@@ -1,0 +1,108 @@
+{
+  "name": "pyqt6-sip",
+  "version": "13.10.2",
+  "build": "py310h630b2a1_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "pyqt6-sip-13.10.2-py310h630b2a1_0.conda",
+  "md5": "f4b127859f9b590e59059dd57989112e",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pyqt6-sip-13.10.2-py310h630b2a1_0.conda",
+  "sha256": "97e89fcb08a1b34c5bff17c554b9f754e620ff0f14dbdf0e70ea50b36bfca1ea",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.42.34433"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only",
+  "timestamp": 1757511118000,
+  "size": 78081,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\pyqt6-sip-13.10.2-py310h630b2a1_0.conda",
+  "extracted_package_dir": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\pyqt6-sip-13.10.2-py310h630b2a1_0",
+  "files": [
+    "Lib/site-packages/PyQt6/sip.cp310-win_amd64.pyd",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/INSTALLER",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/METADATA",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/RECORD",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/REQUESTED",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/WHEEL",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/direct_url.json",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/licenses/LICENSE",
+    "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/PyQt6/sip.cp310-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "b75535f4fcb55b02ce681d0e70cd02444e4995b1d06177be60975dd154f69914",
+        "size_in_bytes": 123208,
+        "sha256_in_prefix": "b75535f4fcb55b02ce681d0e70cd02444e4995b1d06177be60975dd154f69914"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d9313d2c7560efb791759ec9b1fcd3d1c432c58ea6ae44a61688f8bb8f0a037c",
+        "size_in_bytes": 515,
+        "sha256_in_prefix": "d9313d2c7560efb791759ec9b1fcd3d1c432c58ea6ae44a61688f8bb8f0a037c"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "e4ee59b1b77ad541d84ac7e8f3fb6d9ab3e675bd4a8ec5ef0ba9d491392df4e6",
+        "size_in_bytes": 791,
+        "sha256_in_prefix": "e4ee59b1b77ad541d84ac7e8f3fb6d9ab3e675bd4a8ec5ef0ba9d491392df4e6"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "c2d05009082504539e729192e441a728afd56fb0742b14ef069428892cbe8cbd",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "c2d05009082504539e729192e441a728afd56fb0742b14ef069428892cbe8cbd"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2acb2c1cba34c722ba772294a44e4fb3d6979c577ce276cfaeaf629f971bd8dc",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "2acb2c1cba34c722ba772294a44e4fb3d6979c577ce276cfaeaf629f971bd8dc"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "3e6f5b427c36f94ecf86bc01698af7030a1ed6eb3748110d5dbb8d142d804611",
+        "size_in_bytes": 1304,
+        "sha256_in_prefix": "3e6f5b427c36f94ecf86bc01698af7030a1ed6eb3748110d5dbb8d142d804611"
+      },
+      {
+        "_path": "Lib/site-packages/pyqt6_sip-13.10.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "b8685577efad0bd45ce6f3148070b22522ef2ba420869010bb0fde1a6340871f",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "b8685577efad0bd45ce6f3148070b22522ef2ba420869010bb0fde1a6340871f"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\pyqt6-sip-13.10.2-py310h630b2a1_0",
+    "type": 1
+  }
+}

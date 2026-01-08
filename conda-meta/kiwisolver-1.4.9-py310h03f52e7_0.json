@@ -1,0 +1,156 @@
+{
+  "name": "kiwisolver",
+  "version": "1.4.9",
+  "build": "py310h03f52e7_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "kiwisolver-1.4.9-py310h03f52e7_0.conda",
+  "md5": "7b342dca3d3d9192d0f00b0446f7cf03",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/kiwisolver-1.4.9-py310h03f52e7_0.conda",
+  "sha256": "16c8f066853b29fa4b2bf59eaaf4bab377f2418f39c6f8158ee48959b8c5ab4b",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.2,<15",
+    "vc14_runtime >=14.29.30133"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1764159412000,
+  "size": 82508,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\kiwisolver-1.4.9-py310h03f52e7_0.conda",
+  "extracted_package_dir": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\kiwisolver-1.4.9-py310h03f52e7_0",
+  "files": [
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/INSTALLER",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/LICENSE",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/METADATA",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/RECORD",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/REQUESTED",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/WHEEL",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/direct_url.json",
+    "Lib/site-packages/kiwisolver-1.4.9.dist-info/top_level.txt",
+    "Lib/site-packages/kiwisolver/__init__.py",
+    "Lib/site-packages/kiwisolver/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/kiwisolver/__pycache__/exceptions.cpython-310.pyc",
+    "Lib/site-packages/kiwisolver/_cext.cp310-win_amd64.pyd",
+    "Lib/site-packages/kiwisolver/_cext.pyi",
+    "Lib/site-packages/kiwisolver/exceptions.py",
+    "Lib/site-packages/kiwisolver/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cf20799d32de0eefa2ea904e3ac5122f47aed5d352930751eb61724762c49d90",
+        "size_in_bytes": 3289,
+        "sha256_in_prefix": "cf20799d32de0eefa2ea904e3ac5122f47aed5d352930751eb61724762c49d90"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "1f649a8711568336cd2ffd986be10ab043ac767c316a64b9cf26519b6bcae743",
+        "size_in_bytes": 6357,
+        "sha256_in_prefix": "1f649a8711568336cd2ffd986be10ab043ac767c316a64b9cf26519b6bcae743"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "860e8a8bb7b8672e7f5c7c5e52ba0a20fdf504d727891d544c1bc62b13bca797",
+        "size_in_bytes": 1201,
+        "sha256_in_prefix": "860e8a8bb7b8672e7f5c7c5e52ba0a20fdf504d727891d544c1bc62b13bca797"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "7ec5bafbe5857eecd7dac71e7c4e897dc499e5d5e0e61e7dbbc96a9692f9baea",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "7ec5bafbe5857eecd7dac71e7c4e897dc499e5d5e0e61e7dbbc96a9692f9baea"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "9f6219b7304281bc6aa8216de0276877e5d324f57201af497874ad071ea06b0a",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "9f6219b7304281bc6aa8216de0276877e5d324f57201af497874ad071ea06b0a"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver-1.4.9.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "c6ac168fba121e5a488dcc3640c25bf29b9314f7630c13bbf00669f608d387d7",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "c6ac168fba121e5a488dcc3640c25bf29b9314f7630c13bbf00669f608d387d7"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e126be30d2359518772b59fd2c480a05e65755523eb89ac3fb1b24d7a8d84767",
+        "size_in_bytes": 1013,
+        "sha256_in_prefix": "e126be30d2359518772b59fd2c480a05e65755523eb89ac3fb1b24d7a8d84767"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "65a3ef37c7af1248a3005f69910e56b42367ebfee943ebef4a72388162e6808d",
+        "size_in_bytes": 612,
+        "sha256_in_prefix": "65a3ef37c7af1248a3005f69910e56b42367ebfee943ebef4a72388162e6808d"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/__pycache__/exceptions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d3988d2dc205eedb9df9cd2aa259c5cb975e9b7bded9c10b119c70d2e0490e14",
+        "size_in_bytes": 1654,
+        "sha256_in_prefix": "d3988d2dc205eedb9df9cd2aa259c5cb975e9b7bded9c10b119c70d2e0490e14"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/_cext.cp310-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "d8d691fc8182a33bcdfd131a55606572360750fa94150f600550c4ddcfc37063",
+        "size_in_bytes": 164680,
+        "sha256_in_prefix": "d8d691fc8182a33bcdfd131a55606572360750fa94150f600550c4ddcfc37063"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/_cext.pyi",
+        "path_type": "hardlink",
+        "sha256": "fb0eceb628f0eddfbd461ff5f84898b519f62fe49376f8e802b874daccebf2d0",
+        "size_in_bytes": 8657,
+        "sha256_in_prefix": "fb0eceb628f0eddfbd461ff5f84898b519f62fe49376f8e802b874daccebf2d0"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "85a18408089f16356ac13e5eb10d6c122aac6a35ba272762a75ea27873de2f4e",
+        "size_in_bytes": 1242,
+        "sha256_in_prefix": "85a18408089f16356ac13e5eb10d6c122aac6a35ba272762a75ea27873de2f4e"
+      },
+      {
+        "_path": "Lib/site-packages/kiwisolver/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\kiwisolver-1.4.9-py310h03f52e7_0",
+    "type": 1
+  }
+}

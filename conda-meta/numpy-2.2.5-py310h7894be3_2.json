@@ -1,0 +1,40 @@
+{
+  "name": "numpy",
+  "version": "2.2.5",
+  "build": "py310h7894be3_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "numpy-2.2.5-py310h7894be3_2.conda",
+  "md5": "6505b66b04614b3685016fc60a259b1c",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/numpy-2.2.5-py310h7894be3_2.conda",
+  "sha256": "ca32862e9aaefe0a1d029eb160809d246b5a10ef2b956365961aa50365c7daf4",
+  "depends": [
+    "blas 1.0 mkl",
+    "mkl >=2025.0.0,<2026.0a0",
+    "mkl-service >=2.3.0,<3.0a0",
+    "mkl_fft",
+    "mkl_random",
+    "numpy-base 2.2.5 py310h7794460_2",
+    "python >=3.10,<3.11.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.2,<15",
+    "vc14_runtime >=14.29.30133"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1761579729000,
+  "size": 10965,
+  "requested_spec": "numpy",
+  "package_tarball_full_path": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\numpy-2.2.5-py310h7894be3_2.conda",
+  "extracted_package_dir": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\numpy-2.2.5-py310h7894be3_2",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\numpy-2.2.5-py310h7894be3_2",
+    "type": 1
+  }
+}

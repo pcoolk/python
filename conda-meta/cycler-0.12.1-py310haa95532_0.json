@@ -1,0 +1,121 @@
+{
+  "name": "cycler",
+  "version": "0.12.1",
+  "build": "py310haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "cycler-0.12.1-py310haa95532_0.conda",
+  "md5": "ca657246b5f735b4819b2c94d8aa8564",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/cycler-0.12.1-py310haa95532_0.conda",
+  "sha256": "31ea26c27ec1bc92309e98226929dcd1b673e9dd54a02a1c3cf439f862bb1e95",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1766068093000,
+  "size": 16948,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\cycler-0.12.1-py310haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\cycler-0.12.1-py310haa95532_0",
+  "files": [
+    "Lib/site-packages/cycler-0.12.1.dist-info/INSTALLER",
+    "Lib/site-packages/cycler-0.12.1.dist-info/METADATA",
+    "Lib/site-packages/cycler-0.12.1.dist-info/RECORD",
+    "Lib/site-packages/cycler-0.12.1.dist-info/REQUESTED",
+    "Lib/site-packages/cycler-0.12.1.dist-info/WHEEL",
+    "Lib/site-packages/cycler-0.12.1.dist-info/direct_url.json",
+    "Lib/site-packages/cycler-0.12.1.dist-info/licenses/LICENSE",
+    "Lib/site-packages/cycler-0.12.1.dist-info/top_level.txt",
+    "Lib/site-packages/cycler/__init__.py",
+    "Lib/site-packages/cycler/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/cycler/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "084e74e9abc936f417e61cd6b2adab8920d58b4b8c4d64ba9d59c0f06d87181e",
+        "size_in_bytes": 3873,
+        "sha256_in_prefix": "084e74e9abc936f417e61cd6b2adab8920d58b4b8c4d64ba9d59c0f06d87181e"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "c10bfe85e97f1002c79d9377bcb764e6ed8d2f0f97bb9b23c0c29af23aee66e2",
+        "size_in_bytes": 864,
+        "sha256_in_prefix": "c10bfe85e97f1002c79d9377bcb764e6ed8d2f0f97bb9b23c0c29af23aee66e2"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "1f4ed5cf151e608bd78617c09f70dcf164875359bec88209e219845988de1f76",
+        "size_in_bytes": 96,
+        "sha256_in_prefix": "1f4ed5cf151e608bd78617c09f70dcf164875359bec88209e219845988de1f76"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408",
+        "size_in_bytes": 1497,
+        "sha256_in_prefix": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408"
+      },
+      {
+        "_path": "Lib/site-packages/cycler-0.12.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "0fc05554374001e94b6f614e133ee50e973af802f6d7294a3eb321b46eb2cf21",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "0fc05554374001e94b6f614e133ee50e973af802f6d7294a3eb321b46eb2cf21"
+      },
+      {
+        "_path": "Lib/site-packages/cycler/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d4975182fe59cf1a3e5b57afec1fcb5aabb2b163fa2d91fa08793f08eb486971",
+        "size_in_bytes": 16709,
+        "sha256_in_prefix": "d4975182fe59cf1a3e5b57afec1fcb5aabb2b163fa2d91fa08793f08eb486971"
+      },
+      {
+        "_path": "Lib/site-packages/cycler/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a998a25bf0ec2ef17de32584461efe027dffd95309c2eda8a7314c50b7e35734",
+        "size_in_bytes": 16556,
+        "sha256_in_prefix": "a998a25bf0ec2ef17de32584461efe027dffd95309c2eda8a7314c50b7e35734"
+      },
+      {
+        "_path": "Lib/site-packages/cycler/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\pcoolk\\anaconda3\\pkgs\\cycler-0.12.1-py310haa95532_0",
+    "type": 1
+  }
+}
